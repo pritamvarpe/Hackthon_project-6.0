@@ -1,0 +1,247 @@
+{% extends 'advisory/base.html' %}
+
+{% block content %}
+<div class="hero-section text-center">
+    <div class="floating-elements"></div>
+    <div class="container position-relative">
+        <div class="fade-in-up">
+            <h1 class="display-3 mb-4 fw-bold">
+                <i class="fas fa-seedling me-3 pulse"></i>
+                AI-Driven Agricultural Advisory Platform
+            </h1>
+            <p class="lead mb-5 fs-4">Empowering Odisha farmers with intelligent crop yield predictions and personalized recommendations</p>
+            <div class="d-flex flex-column flex-md-row gap-3 justify-content-center">
+                <a href="{% url 'farm_input' %}" class="btn btn-light btn-lg px-5 py-3">
+                    <i class="fas fa-chart-line me-2"></i>Get Your Crop Advisory
+                </a>
+                <a href="#features" class="btn btn-outline-light btn-lg px-5 py-3">
+                    <i class="fas fa-info-circle me-2"></i>Learn More
+                </a>
+            </div>
+        </div>
+        
+        <!-- Stats Section -->
+        <div class="row mt-5 pt-5">
+            <div class="col-md-4 mb-3">
+                <div class="glass-effect p-4 rounded-3 text-center">
+                    <div class="metric-value">30+</div>
+                    <div class="metric-label text-light">Districts Covered</div>
+                </div>
+            </div>
+            <div class="col-md-4 mb-3">
+                <div class="glass-effect p-4 rounded-3 text-center">
+                    <div class="metric-value">8</div>
+                    <div class="metric-label text-light">Major Crops</div>
+                </div>
+            </div>
+            <div class="col-md-4 mb-3">
+                <div class="glass-effect p-4 rounded-3 text-center">
+                    <div class="metric-value">95%</div>
+                    <div class="metric-label text-light">Accuracy Rate</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="container py-5" id="features">
+    <div class="text-center mb-5">
+        <h2 class="display-5 fw-bold mb-3">Why Choose Krishi Salahkar?</h2>
+        <p class="lead text-muted">Advanced AI technology meets traditional farming wisdom</p>
+    </div>
+    
+    <div class="row g-4">
+        <div class="col-lg-4 col-md-6">
+            <div class="card h-100 text-center p-4 border-0">
+                <div class="feature-icon">
+                    <i class="fas fa-brain"></i>
+                </div>
+                <h4 class="mb-3">AI-Powered Predictions</h4>
+                <p class="text-muted">Advanced machine learning models analyze multiple factors to predict crop yields with 95% accuracy using historical data and real-time conditions.</p>
+                <div class="mt-auto">
+                    <span class="badge bg-success">Machine Learning</span>
+                    <span class="badge bg-info">Data Analytics</span>
+                </div>
+            </div>
+        </div>
+        <div class="col-lg-4 col-md-6">
+            <div class="card h-100 text-center p-4 border-0">
+                <div class="feature-icon">
+                    <i class="fas fa-map-marked-alt"></i>
+                </div>
+                <h4 class="mb-3">Odisha-Specific Data</h4>
+                <p class="text-muted">Tailored recommendations based on local climate patterns, soil conditions, and agricultural practices across all 30 districts of Odisha.</p>
+                <div class="mt-auto">
+                    <span class="badge bg-warning">Local Expertise</span>
+                    <span class="badge bg-primary">Regional Data</span>
+                </div>
+            </div>
+        </div>
+        <div class="col-lg-4 col-md-6">
+            <div class="card h-100 text-center p-4 border-0">
+                <div class="feature-icon">
+                    <i class="fas fa-tasks"></i>
+                </div>
+                <h4 class="mb-3">Actionable Insights</h4>
+                <p class="text-muted">Get prioritized, practical recommendations for irrigation scheduling, fertilizer application, and integrated pest management strategies.</p>
+                <div class="mt-auto">
+                    <span class="badge bg-success">Practical</span>
+                    <span class="badge bg-danger">Priority-Based</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    
+    <!-- Key Features Section -->
+    <div class="row mt-5 pt-5">
+        <div class="col-lg-6 mb-4">
+            <div class="card h-100 border-0" style="background: linear-gradient(135deg, #e8f5e8, #f1f8e9);">
+                <div class="card-body p-4">
+                    <h3 class="mb-4"><i class="fas fa-star text-warning me-2"></i>Key Features</h3>
+                    <div class="row g-3">
+                        <div class="col-12">
+                            <div class="d-flex align-items-center p-3 bg-white rounded-3 shadow-sm">
+                                <i class="fas fa-chart-line text-success me-3 fs-4"></i>
+                                <span>Yield prediction with confidence intervals</span>
+                            </div>
+                        </div>
+                        <div class="col-12">
+                            <div class="d-flex align-items-center p-3 bg-white rounded-3 shadow-sm">
+                                <i class="fas fa-map text-primary me-3 fs-4"></i>
+                                <span>District-wise crop recommendations</span>
+                            </div>
+                        </div>
+                        <div class="col-12">
+                            <div class="d-flex align-items-center p-3 bg-white rounded-3 shadow-sm">
+                                <i class="fas fa-calendar-alt text-info me-3 fs-4"></i>
+                                <span>Season-specific advisory (Kharif, Rabi, Zaid)</span>
+                            </div>
+                        </div>
+                        <div class="col-12">
+                            <div class="d-flex align-items-center p-3 bg-white rounded-3 shadow-sm">
+                                <i class="fas fa-tint text-primary me-3 fs-4"></i>
+                                <span>Irrigation and fertilizer guidance</span>
+                            </div>
+                        </div>
+                        <div class="col-12">
+                            <div class="d-flex align-items-center p-3 bg-white rounded-3 shadow-sm">
+                                <i class="fas fa-shield-alt text-danger me-3 fs-4"></i>
+                                <span>Pest and disease management</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="col-lg-6 mb-4">
+            <div class="card h-100 border-0" style="background: linear-gradient(135deg, #fff3e0, #fce4ec);">
+                <div class="card-body p-4">
+                    <h3 class="mb-4"><i class="fas fa-seedling text-success me-2"></i>Supported Crops</h3>
+                    <div class="row g-3">
+                        <div class="col-6">
+                            <div class="text-center p-3 bg-white rounded-3 shadow-sm mb-3">
+                                <i class="fas fa-leaf text-success fs-2 mb-2"></i>
+                                <h6 class="mb-0">Rice</h6>
+                                <small class="text-muted">Staple Crop</small>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="text-center p-3 bg-white rounded-3 shadow-sm mb-3">
+                                <i class="fas fa-seedling text-warning fs-2 mb-2"></i>
+                                <h6 class="mb-0">Maize</h6>
+                                <small class="text-muted">Cereal</small>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="text-center p-3 bg-white rounded-3 shadow-sm mb-3">
+                                <i class="fas fa-wheat-awn text-orange fs-2 mb-2"></i>
+                                <h6 class="mb-0">Wheat</h6>
+                                <small class="text-muted">Winter Crop</small>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="text-center p-3 bg-white rounded-3 shadow-sm mb-3">
+                                <i class="fas fa-circle text-brown fs-2 mb-2"></i>
+                                <h6 class="mb-0">Groundnut</h6>
+                                <small class="text-muted">Oilseed</small>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="text-center p-3 bg-white rounded-3 shadow-sm mb-3">
+                                <i class="fas fa-leaf text-success fs-2 mb-2"></i>
+                                <h6 class="mb-0">Mung</h6>
+                                <small class="text-muted">Pulse</small>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="text-center p-3 bg-white rounded-3 shadow-sm mb-3">
+                                <i class="fas fa-cotton-bureau text-white fs-2 mb-2" style="color: #f8f9fa !important;"></i>
+                                <h6 class="mb-0">Cotton</h6>
+                                <small class="text-muted">Fiber</small>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="text-center p-3 bg-white rounded-3 shadow-sm mb-3">
+                                <i class="fas fa-candy-cane text-success fs-2 mb-2"></i>
+                                <h6 class="mb-0">Sugarcane</h6>
+                                <small class="text-muted">Cash Crop</small>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="text-center p-3 bg-white rounded-3 shadow-sm mb-3">
+                                <i class="fas fa-pepper-hot text-warning fs-2 mb-2"></i>
+                                <h6 class="mb-0">Turmeric</h6>
+                                <small class="text-muted">Spice</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Call to Action -->
+    <div class="text-center mt-5 pt-5">
+        <div class="card border-0" style="background: linear-gradient(135deg, var(--secondary-green), var(--light-green)); color: white;">
+            <div class="card-body p-5">
+                <h3 class="mb-3">Ready to Optimize Your Crop Yield?</h3>
+                <p class="lead mb-4">Join thousands of farmers who are already using AI to make smarter farming decisions</p>
+                <a href="{% url 'farm_input' %}" class="btn btn-light btn-lg px-5 py-3">
+                    <i class="fas fa-rocket me-2"></i>Start Your Advisory Now
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
+
+<script>
+// Add smooth reveal animations
+document.addEventListener('DOMContentLoaded', function() {
+    const cards = document.querySelectorAll('.card');
+    
+    const observerOptions = {
+        threshold: 0.1,
+        rootMargin: '0px 0px -100px 0px'
+    };
+    
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry, index) => {
+            if (entry.isIntersecting) {
+                setTimeout(() => {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }, index * 100);
+            }
+        });
+    }, observerOptions);
+    
+    cards.forEach(card => {
+        card.style.opacity = '0';
+        card.style.transform = 'translateY(30px)';
+        card.style.transition = 'all 0.6s ease';
+        observer.observe(card);
+    });
+});
+</script>
